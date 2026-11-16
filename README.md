@@ -89,7 +89,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-A self-contained Full-stack app project (24 files): top-level directories include `demo/`, `tests/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+A self-contained Full-stack app project (14 files): top-level directories include `demo/`, `tests/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
